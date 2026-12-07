@@ -79,6 +79,7 @@
 #define STR(x) #x
 
 /* count of sound trigger hal clients */
+int dbg_trace_max_lab_reads = 0;
 static unsigned int stdev_ref_cnt = 0;
 static pthread_mutex_t stdev_init_lock;
 static struct sound_trigger_device *stdev = NULL;
